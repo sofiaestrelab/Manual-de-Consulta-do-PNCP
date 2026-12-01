@@ -17,7 +17,7 @@ Sumário
    :numbered:
 
    formatos_de_visualizacao
-   contracapa
+   estrutura_organizacional
    historico_de_versoes
    objetivo
    protocolo_de_comunicacao/index
